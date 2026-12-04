@@ -23,7 +23,7 @@
     "author": "renovate",
     "author_is_bot": true,
     "created_at": "2026-03-12T08:30:22Z",
-    "updated_at": "2026-12-03T04:30:38Z",
+    "updated_at": "2026-12-04T01:06:43Z",
     "closed_at": null,
     "labels": [],
     "assignees": [
@@ -2146,36 +2146,6 @@
     "labels": [],
     "assignees": [],
     "comments": 0
-  },
-  {
-    "repo": "homelab",
-    "number": 983,
-    "title": "apps-local never Ready: worker deployment version cannot register at 512 history shards",
-    "url": "https://github.com/duynhlab/homelab/issues/983",
-    "state": "CLOSED",
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-09-04T13:47:59Z",
-    "updated_at": "2026-09-04T15:48:09Z",
-    "closed_at": "2026-09-04T15:48:09Z",
-    "labels": [],
-    "assignees": [],
-    "comments": 1
-  },
-  {
-    "repo": "homelab",
-    "number": 982,
-    "title": "ClickHouse: five system.* log tables have no retention",
-    "url": "https://github.com/duynhlab/homelab/issues/982",
-    "state": "CLOSED",
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-09-04T13:47:23Z",
-    "updated_at": "2026-09-04T13:57:52Z",
-    "closed_at": "2026-09-04T13:57:52Z",
-    "labels": [],
-    "assignees": [],
-    "comments": 1
   },
   {
     "repo": "admin-service",
