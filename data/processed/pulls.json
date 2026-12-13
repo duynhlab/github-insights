@@ -2699,35 +2699,6 @@
     "self_merged": false
   },
   {
-    "repo": "wolfi-images",
-    "number": 94,
-    "title": "chore(actions)(deps): bump github/codeql-action/upload-sarif from 4.37.9 to 4.38.0 in the actions group",
-    "url": "https://github.com/duynhlab/wolfi-images/pull/94",
-    "state": "MERGED",
-    "draft": false,
-    "author": "dependabot",
-    "author_is_bot": true,
-    "created_at": "2026-09-14T09:08:22Z",
-    "updated_at": "2026-09-14T13:57:58Z",
-    "merged_at": "2026-09-14T13:57:56Z",
-    "closed_at": "2026-09-14T13:57:56Z",
-    "additions": 1,
-    "deletions": 1,
-    "changed_files": 1,
-    "labels": [
-      "dependencies",
-      "github_actions",
-      "size/XS"
-    ],
-    "review_decision": null,
-    "first_human_review_at": null,
-    "first_ai_review_at": null,
-    "human_reviews": 0,
-    "ai_reviews": 0,
-    "reviews": [],
-    "self_merged": false
-  },
-  {
     "repo": "packages",
     "number": 69,
     "title": "ci(release): commit as the renamed duynhbot account",
