@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T01:58:19.055869+00:00",
+  "generated_at": "2026-12-16T16:49:03.038775+00:00",
   "window_days": 90,
   "org": "duynhlab",
-  "repo_count": 28,
+  "repo_count": 30,
   "stale_pr_days": 14,
   "stale_issue_days": 30
 }
