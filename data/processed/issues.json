@@ -16,6 +16,190 @@
   },
   {
     "repo": "homelab",
+    "number": 1686,
+    "title": "[ADR-091] Promote service changes from dev to main",
+    "url": "https://github.com/duynhlab/homelab/issues/1686",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:42:57Z",
+    "updated_at": "2026-12-17T03:46:24Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "area/adr",
+      "epic",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 1
+  },
+  {
+    "repo": "homelab",
+    "number": 1687,
+    "title": "[ADR-092] Promote the tested image on release instead of rebuilding",
+    "url": "https://github.com/duynhlab/homelab/issues/1687",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:00Z",
+    "updated_at": "2026-12-17T03:46:22Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "area/adr",
+      "epic",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 1
+  },
+  {
+    "repo": "homelab",
+    "number": 1691,
+    "title": "[Task] Protect dev, main and release tags with rulesets",
+    "url": "https://github.com/duynhlab/homelab/issues/1691",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:35Z",
+    "updated_at": "2026-12-17T03:46:21Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1695,
+    "title": "[Docs] Describe the adopted dev and main model in the CI/CD docs",
+    "url": "https://github.com/duynhlab/homelab/issues/1695",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:50Z",
+    "updated_at": "2026-12-17T02:43:51Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1694,
+    "title": "[Task] Pin Kind to dev images",
+    "url": "https://github.com/duynhlab/homelab/issues/1694",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:46Z",
+    "updated_at": "2026-12-17T02:43:48Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1693,
+    "title": "[Task] Roll the dev to main promotion out to the remaining app repos",
+    "url": "https://github.com/duynhlab/homelab/issues/1693",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:43Z",
+    "updated_at": "2026-12-17T02:43:44Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1692,
+    "title": "[Task] Pilot the dev to main promotion on user-service",
+    "url": "https://github.com/duynhlab/homelab/issues/1692",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:38Z",
+    "updated_at": "2026-12-17T02:43:40Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1690,
+    "title": "[Task] Restrict pull requests into main to dev, uat and hotfix heads",
+    "url": "https://github.com/duynhlab/homelab/issues/1690",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:31Z",
+    "updated_at": "2026-12-17T02:43:33Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1689,
+    "title": "[Docs] Describe release by digest promotion in the CI/CD docs",
+    "url": "https://github.com/duynhlab/homelab/issues/1689",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:27Z",
+    "updated_at": "2026-12-17T02:43:29Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1688,
+    "title": "[Task] Build each image once per source tree and release by tagging",
+    "url": "https://github.com/duynhlab/homelab/issues/1688",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:24Z",
+    "updated_at": "2026-12-17T02:43:26Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
     "number": 201,
     "title": "Renovate Dashboard",
     "url": "https://github.com/duynhlab/homelab/issues/201",
@@ -23,7 +207,7 @@
     "author": "renovate",
     "author_is_bot": true,
     "created_at": "2026-03-12T08:30:22Z",
-    "updated_at": "2026-12-16T14:17:08Z",
+    "updated_at": "2026-12-17T01:47:08Z",
     "closed_at": null,
     "labels": [],
     "assignees": [
