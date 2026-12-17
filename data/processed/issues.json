@@ -16,6 +16,76 @@
   },
   {
     "repo": "homelab",
+    "number": 1692,
+    "title": "[Task] Pilot the dev to main promotion on user-service",
+    "url": "https://github.com/duynhlab/homelab/issues/1692",
+    "state": "CLOSED",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:38Z",
+    "updated_at": "2026-12-17T10:00:32Z",
+    "closed_at": "2026-12-17T10:00:32Z",
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 1
+  },
+  {
+    "repo": "homelab",
+    "number": 1693,
+    "title": "[Task] Roll the dev to main promotion out to the remaining app repos",
+    "url": "https://github.com/duynhlab/homelab/issues/1693",
+    "state": "CLOSED",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:43Z",
+    "updated_at": "2026-12-17T10:00:29Z",
+    "closed_at": "2026-12-17T10:00:29Z",
+    "labels": [
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 1
+  },
+  {
+    "repo": "homelab",
+    "number": 1701,
+    "title": "[Bug] analytics answers 503 ANALYTICS_UNAVAILABLE while its sources are fresh",
+    "url": "https://github.com/duynhlab/homelab/issues/1701",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T09:28:37Z",
+    "updated_at": "2026-12-17T09:28:39Z",
+    "closed_at": null,
+    "labels": [
+      "area/observability"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1700,
+    "title": "[Bug] CDC PgBouncer pooler fails require-probes (no livenessProbe)",
+    "url": "https://github.com/duynhlab/homelab/issues/1700",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T09:11:36Z",
+    "updated_at": "2026-12-17T09:11:37Z",
+    "closed_at": null,
+    "labels": [
+      "area/databases"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
     "number": 1686,
     "title": "[ADR-091] Promote service changes from dev to main",
     "url": "https://github.com/duynhlab/homelab/issues/1686",
@@ -23,12 +93,49 @@
     "author": "duynhne",
     "author_is_bot": false,
     "created_at": "2026-12-17T02:42:57Z",
-    "updated_at": "2026-12-17T03:46:24Z",
+    "updated_at": "2026-12-17T06:10:32Z",
     "closed_at": null,
     "labels": [
       "area/ci",
       "area/adr",
       "epic",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 2
+  },
+  {
+    "repo": "homelab",
+    "number": 1698,
+    "title": "[Task] Review pull requests through a gh-patcher-managed team instead of the admin bypass",
+    "url": "https://github.com/duynhlab/homelab/issues/1698",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T06:10:21Z",
+    "updated_at": "2026-12-17T06:10:31Z",
+    "closed_at": null,
+    "labels": [
+      "area/security",
+      "area/ci",
+      "priority/normal"
+    ],
+    "assignees": [],
+    "comments": 1
+  },
+  {
+    "repo": "homelab",
+    "number": 1691,
+    "title": "[Task] Protect dev, main and release tags with rulesets",
+    "url": "https://github.com/duynhlab/homelab/issues/1691",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-17T02:43:35Z",
+    "updated_at": "2026-12-17T05:49:59Z",
+    "closed_at": null,
+    "labels": [
+      "area/ci",
       "priority/normal"
     ],
     "assignees": [],
@@ -53,24 +160,6 @@
     ],
     "assignees": [],
     "comments": 1
-  },
-  {
-    "repo": "homelab",
-    "number": 1691,
-    "title": "[Task] Protect dev, main and release tags with rulesets",
-    "url": "https://github.com/duynhlab/homelab/issues/1691",
-    "state": "OPEN",
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-12-17T02:43:35Z",
-    "updated_at": "2026-12-17T03:46:21Z",
-    "closed_at": null,
-    "labels": [
-      "area/ci",
-      "priority/normal"
-    ],
-    "assignees": [],
-    "comments": 0
   },
   {
     "repo": "homelab",
@@ -100,42 +189,6 @@
     "author_is_bot": false,
     "created_at": "2026-12-17T02:43:46Z",
     "updated_at": "2026-12-17T02:43:48Z",
-    "closed_at": null,
-    "labels": [
-      "area/ci",
-      "priority/normal"
-    ],
-    "assignees": [],
-    "comments": 0
-  },
-  {
-    "repo": "homelab",
-    "number": 1693,
-    "title": "[Task] Roll the dev to main promotion out to the remaining app repos",
-    "url": "https://github.com/duynhlab/homelab/issues/1693",
-    "state": "OPEN",
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-12-17T02:43:43Z",
-    "updated_at": "2026-12-17T02:43:44Z",
-    "closed_at": null,
-    "labels": [
-      "area/ci",
-      "priority/normal"
-    ],
-    "assignees": [],
-    "comments": 0
-  },
-  {
-    "repo": "homelab",
-    "number": 1692,
-    "title": "[Task] Pilot the dev to main promotion on user-service",
-    "url": "https://github.com/duynhlab/homelab/issues/1692",
-    "state": "OPEN",
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-12-17T02:43:38Z",
-    "updated_at": "2026-12-17T02:43:40Z",
     "closed_at": null,
     "labels": [
       "area/ci",

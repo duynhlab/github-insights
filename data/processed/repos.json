@@ -10,7 +10,7 @@
     "name": "gha-workflows",
     "url": "https://github.com/duynhlab/gha-workflows",
     "lang": null,
-    "pushed_at": "2026-12-17T03:12:59Z",
+    "pushed_at": "2026-12-17T04:51:49Z",
     "default_branch": "main"
   },
   {
@@ -31,64 +31,64 @@
     "name": "homelab",
     "url": "https://github.com/duynhlab/homelab",
     "lang": "Python",
-    "pushed_at": "2026-12-17T02:48:34Z",
+    "pushed_at": "2026-12-17T07:49:55Z",
     "default_branch": "main"
   },
   {
     "name": "user-service",
     "url": "https://github.com/duynhlab/user-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T15:23:08Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:50:07Z",
+    "default_branch": "dev"
   },
   {
     "name": "product-service",
     "url": "https://github.com/duynhlab/product-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T14:12:52Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:46Z",
+    "default_branch": "dev"
   },
   {
     "name": "cart-service",
     "url": "https://github.com/duynhlab/cart-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T16:13:07Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:01Z",
+    "default_branch": "dev"
   },
   {
     "name": "order-service",
     "url": "https://github.com/duynhlab/order-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T20:13:22Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:32Z",
+    "default_branch": "dev"
   },
   {
     "name": "review-service",
     "url": "https://github.com/duynhlab/review-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T14:13:25Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:53Z",
+    "default_branch": "dev"
   },
   {
     "name": "notification-service",
     "url": "https://github.com/duynhlab/notification-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T14:09:19Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:25Z",
+    "default_branch": "dev"
   },
   {
     "name": "shipping-service",
     "url": "https://github.com/duynhlab/shipping-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T23:04:18Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:50:00Z",
+    "default_branch": "dev"
   },
   {
     "name": "frontend",
     "url": "https://github.com/duynhlab/frontend",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-16T17:55:31Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:11Z",
+    "default_branch": "dev"
   },
   {
     "name": "backstage",
@@ -101,7 +101,7 @@
     "name": "gh-patcher",
     "url": "https://github.com/duynhlab/gh-patcher",
     "lang": "Go",
-    "pushed_at": "2026-12-17T01:36:21Z",
+    "pushed_at": "2026-12-17T05:46:03Z",
     "default_branch": "main"
   },
   {
@@ -115,7 +115,7 @@
     "name": "github-insights",
     "url": "https://github.com/duynhlab/github-insights",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-16T23:51:51Z",
+    "pushed_at": "2026-12-17T04:41:25Z",
     "default_branch": "main"
   },
   {
@@ -136,15 +136,15 @@
     "name": "payment-service",
     "url": "https://github.com/duynhlab/payment-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T14:14:26Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:39Z",
+    "default_branch": "dev"
   },
   {
     "name": "checkout-service",
     "url": "https://github.com/duynhlab/checkout-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T21:23:27Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:05Z",
+    "default_branch": "dev"
   },
   {
     "name": "gitops",
@@ -164,22 +164,22 @@
     "name": "inventory-service",
     "url": "https://github.com/duynhlab/inventory-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T14:12:24Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:49:19Z",
+    "default_branch": "dev"
   },
   {
     "name": "release-radar",
     "url": "https://github.com/duynhlab/release-radar",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-16T22:12:53Z",
+    "pushed_at": "2026-12-17T08:25:44Z",
     "default_branch": "main"
   },
   {
     "name": "admin-service",
     "url": "https://github.com/duynhlab/admin-service",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-17T04:26:20Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:48:51Z",
+    "default_branch": "dev"
   },
   {
     "name": "images",
@@ -192,21 +192,21 @@
     "name": "analytics-service",
     "url": "https://github.com/duynhlab/analytics-service",
     "lang": "Go",
-    "pushed_at": "2026-12-16T14:19:44Z",
-    "default_branch": "main"
+    "pushed_at": "2026-12-17T09:48:54Z",
+    "default_branch": "dev"
   },
   {
     "name": "dep-radar",
     "url": "https://github.com/duynhlab/dep-radar",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-16T22:15:07Z",
+    "pushed_at": "2026-12-17T08:37:08Z",
     "default_branch": "main"
   },
   {
     "name": "gha-workflows-e2e",
     "url": "https://github.com/duynhlab/gha-workflows-e2e",
     "lang": "Go",
-    "pushed_at": "2026-12-17T03:42:48Z",
+    "pushed_at": "2026-12-17T04:56:38Z",
     "default_branch": "dev"
   }
 ]
