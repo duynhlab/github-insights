@@ -1030,33 +1030,6 @@
     "self_merged": true
   },
   {
-    "repo": "grafana-dashboards",
-    "number": 20,
-    "title": "refactor(as-code): group generated output by domain",
-    "url": "https://github.com/duynhlab/grafana-dashboards/pull/20",
-    "state": "MERGED",
-    "draft": false,
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-09-21T09:10:31Z",
-    "updated_at": "2026-09-21T09:21:13Z",
-    "merged_at": "2026-09-21T09:21:11Z",
-    "closed_at": "2026-09-21T09:21:11Z",
-    "additions": 208,
-    "deletions": 51,
-    "changed_files": 48,
-    "labels": [
-      "size/L"
-    ],
-    "review_decision": null,
-    "first_human_review_at": null,
-    "first_ai_review_at": null,
-    "human_reviews": 0,
-    "ai_reviews": 0,
-    "reviews": [],
-    "self_merged": false
-  },
-  {
     "repo": "gha-workflows",
     "number": 173,
     "title": "build(deps): bump the codeql-action group across 1 directory with 3 updates",
@@ -3127,7 +3100,7 @@
     "author": "renovate",
     "author_is_bot": true,
     "created_at": "2026-12-14T02:36:28Z",
-    "updated_at": "2026-12-20T06:04:30Z",
+    "updated_at": "2026-12-20T10:20:20Z",
     "merged_at": null,
     "closed_at": null,
     "additions": 1,
@@ -29429,33 +29402,6 @@
     "self_merged": true
   },
   {
-    "repo": "review-service",
-    "number": 167,
-    "title": "build(deps): bump google.golang.org/grpc from 1.82.1 to 1.83.2",
-    "url": "https://github.com/duynhlab/review-service/pull/167",
-    "state": "CLOSED",
-    "draft": false,
-    "author": "dependabot",
-    "author_is_bot": true,
-    "created_at": "2026-09-18T06:45:11Z",
-    "updated_at": "2026-09-21T10:44:29Z",
-    "merged_at": null,
-    "closed_at": "2026-09-21T10:44:27Z",
-    "additions": 20,
-    "deletions": 20,
-    "changed_files": 2,
-    "labels": [
-      "size/S"
-    ],
-    "review_decision": "REVIEW_REQUIRED",
-    "first_human_review_at": null,
-    "first_ai_review_at": null,
-    "human_reviews": 0,
-    "ai_reviews": 0,
-    "reviews": [],
-    "self_merged": false
-  },
-  {
     "repo": "notification-service",
     "number": 246,
     "title": "chore(release): promote dev to main for v2.4.9",
@@ -39493,33 +39439,6 @@
     "ai_reviews": 0,
     "reviews": [],
     "self_merged": true
-  },
-  {
-    "repo": "payment-service",
-    "number": 102,
-    "title": "Bump google.golang.org/grpc from 1.82.1 to 1.83.2",
-    "url": "https://github.com/duynhlab/payment-service/pull/102",
-    "state": "CLOSED",
-    "draft": false,
-    "author": "dependabot",
-    "author_is_bot": true,
-    "created_at": "2026-09-18T06:45:22Z",
-    "updated_at": "2026-09-21T09:30:55Z",
-    "merged_at": null,
-    "closed_at": "2026-09-21T09:30:54Z",
-    "additions": 20,
-    "deletions": 20,
-    "changed_files": 2,
-    "labels": [
-      "size/S"
-    ],
-    "review_decision": "REVIEW_REQUIRED",
-    "first_human_review_at": null,
-    "first_ai_review_at": null,
-    "human_reviews": 0,
-    "ai_reviews": 0,
-    "reviews": [],
-    "self_merged": false
   },
   {
     "repo": "checkout-service",
