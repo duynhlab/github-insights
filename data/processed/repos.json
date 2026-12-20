@@ -31,7 +31,7 @@
     "name": "homelab",
     "url": "https://github.com/duynhlab/homelab",
     "lang": "Python",
-    "pushed_at": "2026-12-19T17:26:45Z",
+    "pushed_at": "2026-12-20T14:54:58Z",
     "default_branch": "main"
   },
   {
@@ -115,7 +115,7 @@
     "name": "github-insights",
     "url": "https://github.com/duynhlab/github-insights",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-20T08:58:14Z",
+    "pushed_at": "2026-12-20T11:42:52Z",
     "default_branch": "main"
   },
   {
@@ -208,5 +208,12 @@
     "lang": "Go",
     "pushed_at": "2026-12-17T13:49:44Z",
     "default_branch": "dev"
+  },
+  {
+    "name": "trail-studio",
+    "url": "https://github.com/duynhlab/trail-studio",
+    "lang": "TypeScript",
+    "pushed_at": "2026-12-20T16:12:46Z",
+    "default_branch": "main"
   }
 ]
