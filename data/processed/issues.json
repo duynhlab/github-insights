@@ -23,13 +23,30 @@
     "author": "renovate",
     "author_is_bot": true,
     "created_at": "2026-03-12T08:30:22Z",
-    "updated_at": "2026-12-21T17:10:09Z",
+    "updated_at": "2026-12-22T10:09:38Z",
     "closed_at": null,
     "labels": [],
     "assignees": [
       "duynhne"
     ],
     "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1477,
+    "title": "[ADR-090] Keep the Documentation Procedure in a Dedicated homelab-docs Skill",
+    "url": "https://github.com/duynhlab/homelab/issues/1477",
+    "state": "CLOSED",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-11-01T13:46:49Z",
+    "updated_at": "2026-12-22T07:29:03Z",
+    "closed_at": "2026-11-01T13:51:35Z",
+    "labels": [
+      "area/adr"
+    ],
+    "assignees": [],
+    "comments": 2
   },
   {
     "repo": "homelab",
@@ -40,13 +57,13 @@
     "author": "duynhne",
     "author_is_bot": false,
     "created_at": "2026-12-17T09:28:37Z",
-    "updated_at": "2026-12-21T14:08:55Z",
+    "updated_at": "2026-12-22T03:39:41Z",
     "closed_at": null,
     "labels": [
       "area/observability"
     ],
     "assignees": [],
-    "comments": 3
+    "comments": 4
   },
   {
     "repo": "homelab",
@@ -1438,23 +1455,6 @@
       "duynhne"
     ],
     "comments": 0
-  },
-  {
-    "repo": "homelab",
-    "number": 1477,
-    "title": "[ADR-090] Keep the Documentation Procedure in a Dedicated homelab-docs Skill",
-    "url": "https://github.com/duynhlab/homelab/issues/1477",
-    "state": "CLOSED",
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-11-01T13:46:49Z",
-    "updated_at": "2026-11-01T13:51:35Z",
-    "closed_at": "2026-11-01T13:51:35Z",
-    "labels": [
-      "area/adr"
-    ],
-    "assignees": [],
-    "comments": 1
   },
   {
     "repo": "homelab",

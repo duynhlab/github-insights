@@ -31,63 +31,63 @@
     "name": "homelab",
     "url": "https://github.com/duynhlab/homelab",
     "lang": "Python",
-    "pushed_at": "2026-12-21T17:10:11Z",
+    "pushed_at": "2026-12-22T10:06:53Z",
     "default_branch": "main"
   },
   {
     "name": "user-service",
     "url": "https://github.com/duynhlab/user-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:32Z",
+    "pushed_at": "2026-12-22T08:43:45Z",
     "default_branch": "dev"
   },
   {
     "name": "product-service",
     "url": "https://github.com/duynhlab/product-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:35Z",
+    "pushed_at": "2026-12-22T08:43:53Z",
     "default_branch": "dev"
   },
   {
     "name": "cart-service",
     "url": "https://github.com/duynhlab/cart-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:42Z",
+    "pushed_at": "2026-12-22T08:44:12Z",
     "default_branch": "dev"
   },
   {
     "name": "order-service",
     "url": "https://github.com/duynhlab/order-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:45Z",
+    "pushed_at": "2026-12-22T08:43:27Z",
     "default_branch": "dev"
   },
   {
     "name": "review-service",
     "url": "https://github.com/duynhlab/review-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:49Z",
+    "pushed_at": "2026-12-22T08:44:21Z",
     "default_branch": "dev"
   },
   {
     "name": "notification-service",
     "url": "https://github.com/duynhlab/notification-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:55Z",
+    "pushed_at": "2026-12-22T08:44:38Z",
     "default_branch": "dev"
   },
   {
     "name": "shipping-service",
     "url": "https://github.com/duynhlab/shipping-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:52Z",
+    "pushed_at": "2026-12-22T08:44:30Z",
     "default_branch": "dev"
   },
   {
     "name": "frontend",
     "url": "https://github.com/duynhlab/frontend",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-21T17:55:29Z",
+    "pushed_at": "2026-12-22T08:45:23Z",
     "default_branch": "dev"
   },
   {
@@ -115,7 +115,7 @@
     "name": "github-insights",
     "url": "https://github.com/duynhlab/github-insights",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-21T14:17:28Z",
+    "pushed_at": "2026-12-22T08:06:17Z",
     "default_branch": "main"
   },
   {
@@ -136,14 +136,14 @@
     "name": "payment-service",
     "url": "https://github.com/duynhlab/payment-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:58Z",
+    "pushed_at": "2026-12-22T08:44:47Z",
     "default_branch": "dev"
   },
   {
     "name": "checkout-service",
     "url": "https://github.com/duynhlab/checkout-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:09:01Z",
+    "pushed_at": "2026-12-22T08:44:56Z",
     "default_branch": "dev"
   },
   {
@@ -164,21 +164,21 @@
     "name": "inventory-service",
     "url": "https://github.com/duynhlab/inventory-service",
     "lang": "Go",
-    "pushed_at": "2026-12-18T10:08:39Z",
+    "pushed_at": "2026-12-22T08:44:03Z",
     "default_branch": "dev"
   },
   {
     "name": "release-radar",
     "url": "https://github.com/duynhlab/release-radar",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-21T22:04:38Z",
+    "pushed_at": "2026-12-22T08:52:06Z",
     "default_branch": "main"
   },
   {
     "name": "admin-service",
     "url": "https://github.com/duynhlab/admin-service",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-21T04:32:32Z",
+    "pushed_at": "2026-12-22T08:45:13Z",
     "default_branch": "dev"
   },
   {
@@ -192,14 +192,14 @@
     "name": "analytics-service",
     "url": "https://github.com/duynhlab/analytics-service",
     "lang": "Go",
-    "pushed_at": "2026-12-21T15:58:04Z",
+    "pushed_at": "2026-12-22T08:46:00Z",
     "default_branch": "dev"
   },
   {
     "name": "dep-radar",
     "url": "https://github.com/duynhlab/dep-radar",
     "lang": "TypeScript",
-    "pushed_at": "2026-12-21T22:08:34Z",
+    "pushed_at": "2026-12-22T09:11:27Z",
     "default_branch": "main"
   },
   {
@@ -214,6 +214,13 @@
     "url": "https://github.com/duynhlab/trail-studio",
     "lang": "TypeScript",
     "pushed_at": "2026-12-21T15:44:10Z",
+    "default_branch": "main"
+  },
+  {
+    "name": "skills",
+    "url": "https://github.com/duynhlab/skills",
+    "lang": "Shell",
+    "pushed_at": "2026-12-22T08:11:51Z",
     "default_branch": "main"
   }
 ]
