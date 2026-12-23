@@ -2,7 +2,7 @@
   {
     "repo": "admin-service",
     "week": "2026-W41",
-    "commits": 21
+    "commits": 20
   },
   {
     "repo": "cart-service",
@@ -42,7 +42,7 @@
   {
     "repo": "homelab",
     "week": "2026-W41",
-    "commits": 109
+    "commits": 89
   },
   {
     "repo": "images",
@@ -77,7 +77,7 @@
   {
     "repo": "release-radar",
     "week": "2026-W41",
-    "commits": 12
+    "commits": 22
   },
   {
     "repo": "review-service",
@@ -105,6 +105,11 @@
     "commits": 2
   },
   {
+    "repo": "analytics-service",
+    "week": "2026-W42",
+    "commits": 1
+  },
+  {
     "repo": "cart-service",
     "week": "2026-W42",
     "commits": 1
@@ -130,14 +135,19 @@
     "commits": 22
   },
   {
-    "repo": "helm-charts",
+    "repo": "grafana-dashboards",
     "week": "2026-W42",
-    "commits": 2
+    "commits": 4
   },
   {
     "repo": "homelab",
     "week": "2026-W42",
-    "commits": 21
+    "commits": 27
+  },
+  {
+    "repo": "images",
+    "week": "2026-W42",
+    "commits": 2
   },
   {
     "repo": "inventory-service",
@@ -172,7 +182,7 @@
   {
     "repo": "release-radar",
     "week": "2026-W42",
-    "commits": 22
+    "commits": 12
   },
   {
     "repo": "review-service",
@@ -185,14 +195,14 @@
     "commits": 1
   },
   {
-    "repo": "admin-service",
-    "week": "2026-W43",
+    "repo": "wolfi-images",
+    "week": "2026-W42",
     "commits": 2
   },
   {
-    "repo": "analytics-service",
+    "repo": "admin-service",
     "week": "2026-W43",
-    "commits": 1
+    "commits": 2
   },
   {
     "repo": "cart-service",
@@ -217,12 +227,12 @@
   {
     "repo": "github-insights",
     "week": "2026-W43",
-    "commits": 27
+    "commits": 28
   },
   {
     "repo": "grafana-dashboards",
     "week": "2026-W43",
-    "commits": 6
+    "commits": 2
   },
   {
     "repo": "helm-charts",
@@ -232,12 +242,12 @@
   {
     "repo": "homelab",
     "week": "2026-W43",
-    "commits": 47
+    "commits": 35
   },
   {
     "repo": "images",
     "week": "2026-W43",
-    "commits": 12
+    "commits": 10
   },
   {
     "repo": "inventory-service",
@@ -267,282 +277,262 @@
   {
     "repo": "release-radar",
     "week": "2026-W43",
-    "commits": 15
-  },
-  {
-    "repo": "review-service",
-    "week": "2026-W43",
-    "commits": 3
-  },
-  {
-    "repo": "shipping-service",
-    "week": "2026-W43",
-    "commits": 3
-  },
-  {
-    "repo": "user-service",
-    "week": "2026-W43",
-    "commits": 3
-  },
-  {
-    "repo": "wolfi-images",
-    "week": "2026-W43",
-    "commits": 2
-  },
-  {
-    "repo": "admin-service",
-    "week": "2026-W44",
-    "commits": 8
-  },
-  {
-    "repo": "analytics-service",
-    "week": "2026-W44",
-    "commits": 3
-  },
-  {
-    "repo": "cart-service",
-    "week": "2026-W44",
-    "commits": 6
-  },
-  {
-    "repo": "checkout-service",
-    "week": "2026-W44",
-    "commits": 8
-  },
-  {
-    "repo": "frontend",
-    "week": "2026-W44",
-    "commits": 4
-  },
-  {
-    "repo": "github-insights",
-    "week": "2026-W44",
-    "commits": 41
-  },
-  {
-    "repo": "grafana-dashboards",
-    "week": "2026-W44",
-    "commits": 1
-  },
-  {
-    "repo": "homelab",
-    "week": "2026-W44",
-    "commits": 41
-  },
-  {
-    "repo": "images",
-    "week": "2026-W44",
-    "commits": 2
-  },
-  {
-    "repo": "inventory-service",
-    "week": "2026-W44",
-    "commits": 6
-  },
-  {
-    "repo": "notification-service",
-    "week": "2026-W44",
-    "commits": 6
-  },
-  {
-    "repo": "order-service",
-    "week": "2026-W44",
-    "commits": 8
-  },
-  {
-    "repo": "payment-service",
-    "week": "2026-W44",
-    "commits": 6
-  },
-  {
-    "repo": "product-service",
-    "week": "2026-W44",
-    "commits": 9
-  },
-  {
-    "repo": "release-radar",
-    "week": "2026-W44",
-    "commits": 16
-  },
-  {
-    "repo": "review-service",
-    "week": "2026-W44",
-    "commits": 5
-  },
-  {
-    "repo": "shipping-service",
-    "week": "2026-W44",
-    "commits": 6
-  },
-  {
-    "repo": "user-service",
-    "week": "2026-W44",
-    "commits": 6
-  },
-  {
-    "repo": "wolfi-images",
-    "week": "2026-W44",
-    "commits": 1
-  },
-  {
-    "repo": "admin-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "analytics-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "cart-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "checkout-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "dep-radar",
-    "week": "2026-W45",
-    "commits": 14
-  },
-  {
-    "repo": "frontend",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "gha-workflows",
-    "week": "2026-W45",
-    "commits": 4
-  },
-  {
-    "repo": "github-insights",
-    "week": "2026-W45",
-    "commits": 23
-  },
-  {
-    "repo": "helm-charts",
-    "week": "2026-W45",
-    "commits": 1
-  },
-  {
-    "repo": "homelab",
-    "week": "2026-W45",
-    "commits": 77
-  },
-  {
-    "repo": "images",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "inventory-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "notification-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "order-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "payment-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "product-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "release-radar",
-    "week": "2026-W45",
-    "commits": 15
-  },
-  {
-    "repo": "review-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "shipping-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "user-service",
-    "week": "2026-W45",
-    "commits": 2
-  },
-  {
-    "repo": "wolfi-images",
-    "week": "2026-W45",
-    "commits": 1
-  },
-  {
-    "repo": "dep-radar",
-    "week": "2026-W46",
-    "commits": 13
-  },
-  {
-    "repo": "gha-workflows",
-    "week": "2026-W46",
-    "commits": 1
-  },
-  {
-    "repo": "github-insights",
-    "week": "2026-W46",
-    "commits": 23
-  },
-  {
-    "repo": "homelab",
-    "week": "2026-W46",
-    "commits": 5
-  },
-  {
-    "repo": "release-radar",
-    "week": "2026-W46",
     "commits": 17
   },
   {
-    "repo": "dep-radar",
-    "week": "2026-W47",
-    "commits": 9
+    "repo": "review-service",
+    "week": "2026-W43",
+    "commits": 3
+  },
+  {
+    "repo": "shipping-service",
+    "week": "2026-W43",
+    "commits": 3
+  },
+  {
+    "repo": "user-service",
+    "week": "2026-W43",
+    "commits": 3
+  },
+  {
+    "repo": "admin-service",
+    "week": "2026-W44",
+    "commits": 8
+  },
+  {
+    "repo": "analytics-service",
+    "week": "2026-W44",
+    "commits": 3
+  },
+  {
+    "repo": "cart-service",
+    "week": "2026-W44",
+    "commits": 6
+  },
+  {
+    "repo": "checkout-service",
+    "week": "2026-W44",
+    "commits": 8
+  },
+  {
+    "repo": "frontend",
+    "week": "2026-W44",
+    "commits": 4
   },
   {
     "repo": "github-insights",
-    "week": "2026-W47",
-    "commits": 20
+    "week": "2026-W44",
+    "commits": 41
+  },
+  {
+    "repo": "grafana-dashboards",
+    "week": "2026-W44",
+    "commits": 1
   },
   {
     "repo": "homelab",
-    "week": "2026-W47",
-    "commits": 30
+    "week": "2026-W44",
+    "commits": 39
   },
   {
     "repo": "images",
-    "week": "2026-W47",
+    "week": "2026-W44",
+    "commits": 2
+  },
+  {
+    "repo": "inventory-service",
+    "week": "2026-W44",
+    "commits": 6
+  },
+  {
+    "repo": "notification-service",
+    "week": "2026-W44",
+    "commits": 6
+  },
+  {
+    "repo": "order-service",
+    "week": "2026-W44",
+    "commits": 8
+  },
+  {
+    "repo": "payment-service",
+    "week": "2026-W44",
+    "commits": 6
+  },
+  {
+    "repo": "product-service",
+    "week": "2026-W44",
+    "commits": 9
+  },
+  {
+    "repo": "release-radar",
+    "week": "2026-W44",
+    "commits": 14
+  },
+  {
+    "repo": "review-service",
+    "week": "2026-W44",
+    "commits": 5
+  },
+  {
+    "repo": "shipping-service",
+    "week": "2026-W44",
+    "commits": 6
+  },
+  {
+    "repo": "user-service",
+    "week": "2026-W44",
+    "commits": 6
+  },
+  {
+    "repo": "wolfi-images",
+    "week": "2026-W44",
+    "commits": 1
+  },
+  {
+    "repo": "admin-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "analytics-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "cart-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "checkout-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "frontend",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "gha-workflows",
+    "week": "2026-W45",
+    "commits": 4
+  },
+  {
+    "repo": "github-insights",
+    "week": "2026-W45",
+    "commits": 22
+  },
+  {
+    "repo": "helm-charts",
+    "week": "2026-W45",
+    "commits": 1
+  },
+  {
+    "repo": "homelab",
+    "week": "2026-W45",
+    "commits": 79
+  },
+  {
+    "repo": "images",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "inventory-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "notification-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "order-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "payment-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "product-service",
+    "week": "2026-W45",
     "commits": 2
   },
   {
     "repo": "release-radar",
-    "week": "2026-W47",
-    "commits": 14
+    "week": "2026-W45",
+    "commits": 15
   },
   {
-    "repo": "dep-radar",
-    "week": "2026-W48",
-    "commits": 12
+    "repo": "review-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "shipping-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "user-service",
+    "week": "2026-W45",
+    "commits": 2
+  },
+  {
+    "repo": "wolfi-images",
+    "week": "2026-W45",
+    "commits": 1
+  },
+  {
+    "repo": "gha-workflows",
+    "week": "2026-W46",
+    "commits": 1
+  },
+  {
+    "repo": "github-insights",
+    "week": "2026-W46",
+    "commits": 23
+  },
+  {
+    "repo": "homelab",
+    "week": "2026-W46",
+    "commits": 4
+  },
+  {
+    "repo": "images",
+    "week": "2026-W46",
+    "commits": 1
+  },
+  {
+    "repo": "release-radar",
+    "week": "2026-W46",
+    "commits": 18
+  },
+  {
+    "repo": "github-insights",
+    "week": "2026-W47",
+    "commits": 19
+  },
+  {
+    "repo": "homelab",
+    "week": "2026-W47",
+    "commits": 29
+  },
+  {
+    "repo": "images",
+    "week": "2026-W47",
+    "commits": 1
+  },
+  {
+    "repo": "release-radar",
+    "week": "2026-W47",
+    "commits": 13
   },
   {
     "repo": "github-insights",
@@ -552,22 +542,17 @@
   {
     "repo": "homelab",
     "week": "2026-W48",
-    "commits": 28
+    "commits": 27
   },
   {
     "repo": "release-radar",
     "week": "2026-W48",
-    "commits": 16
-  },
-  {
-    "repo": "dep-radar",
-    "week": "2026-W49",
-    "commits": 14
+    "commits": 21
   },
   {
     "repo": "github-insights",
     "week": "2026-W49",
-    "commits": 16
+    "commits": 14
   },
   {
     "repo": "homelab",
@@ -577,17 +562,12 @@
   {
     "repo": "release-radar",
     "week": "2026-W49",
-    "commits": 17
-  },
-  {
-    "repo": "dep-radar",
-    "week": "2026-W50",
-    "commits": 9
+    "commits": 11
   },
   {
     "repo": "github-insights",
     "week": "2026-W50",
-    "commits": 12
+    "commits": 14
   },
   {
     "repo": "grafana-dashboards",
@@ -597,7 +577,7 @@
   {
     "repo": "homelab",
     "week": "2026-W50",
-    "commits": 44
+    "commits": 45
   },
   {
     "repo": "images",
@@ -610,14 +590,24 @@
     "commits": 17
   },
   {
-    "repo": "dep-radar",
+    "repo": "analytics-service",
     "week": "2026-W51",
-    "commits": 6
+    "commits": 2
+  },
+  {
+    "repo": "cart-service",
+    "week": "2026-W51",
+    "commits": 2
+  },
+  {
+    "repo": "checkout-service",
+    "week": "2026-W51",
+    "commits": 2
   },
   {
     "repo": "github-insights",
     "week": "2026-W51",
-    "commits": 11
+    "commits": 10
   },
   {
     "repo": "grafana-dashboards",
@@ -627,42 +617,82 @@
   {
     "repo": "homelab",
     "week": "2026-W51",
-    "commits": 3
+    "commits": 12
+  },
+  {
+    "repo": "inventory-service",
+    "week": "2026-W51",
+    "commits": 2
+  },
+  {
+    "repo": "notification-service",
+    "week": "2026-W51",
+    "commits": 2
+  },
+  {
+    "repo": "order-service",
+    "week": "2026-W51",
+    "commits": 2
+  },
+  {
+    "repo": "packages",
+    "week": "2026-W51",
+    "commits": 1
+  },
+  {
+    "repo": "payment-service",
+    "week": "2026-W51",
+    "commits": 2
+  },
+  {
+    "repo": "product-service",
+    "week": "2026-W51",
+    "commits": 2
   },
   {
     "repo": "release-radar",
     "week": "2026-W51",
-    "commits": 9
+    "commits": 10
+  },
+  {
+    "repo": "review-service",
+    "week": "2026-W51",
+    "commits": 2
+  },
+  {
+    "repo": "shipping-service",
+    "week": "2026-W51",
+    "commits": 2
+  },
+  {
+    "repo": "user-service",
+    "week": "2026-W51",
+    "commits": 2
   },
   {
     "repo": "admin-service",
     "week": "2026-W52",
-    "commits": 6
+    "commits": 7
   },
   {
     "repo": "analytics-service",
     "week": "2026-W52",
-    "commits": 12
+    "commits": 11
   },
   {
     "repo": "cart-service",
     "week": "2026-W52",
-    "commits": 8
+    "commits": 7
   },
   {
     "repo": "checkout-service",
     "week": "2026-W52",
-    "commits": 9
-  },
-  {
-    "repo": "dep-radar",
-    "week": "2026-W52",
-    "commits": 13
+    "commits": 8
   },
   {
     "repo": "frontend",
     "week": "2026-W52",
-    "commits": 6
+    "commits": 7
   },
   {
     "repo": "gh-patcher",
@@ -682,7 +712,7 @@
   {
     "repo": "github-insights",
     "week": "2026-W52",
-    "commits": 21
+    "commits": 23
   },
   {
     "repo": "grafana-dashboards",
@@ -692,37 +722,32 @@
   {
     "repo": "homelab",
     "week": "2026-W52",
-    "commits": 53
+    "commits": 50
   },
   {
     "repo": "inventory-service",
     "week": "2026-W52",
-    "commits": 8
+    "commits": 7
   },
   {
     "repo": "notification-service",
     "week": "2026-W52",
-    "commits": 8
+    "commits": 7
   },
   {
     "repo": "order-service",
     "week": "2026-W52",
-    "commits": 9
-  },
-  {
-    "repo": "packages",
-    "week": "2026-W52",
-    "commits": 1
+    "commits": 8
   },
   {
     "repo": "payment-service",
     "week": "2026-W52",
-    "commits": 8
+    "commits": 7
   },
   {
     "repo": "product-service",
     "week": "2026-W52",
-    "commits": 9
+    "commits": 8
   },
   {
     "repo": "release-radar",
@@ -732,21 +757,21 @@
   {
     "repo": "review-service",
     "week": "2026-W52",
-    "commits": 8
+    "commits": 7
   },
   {
     "repo": "shipping-service",
     "week": "2026-W52",
-    "commits": 8
+    "commits": 7
   },
   {
-    "repo": "trail-studio",
+    "repo": "skills",
     "week": "2026-W52",
-    "commits": 11
+    "commits": 22
   },
   {
     "repo": "user-service",
     "week": "2026-W52",
-    "commits": 8
+    "commits": 7
   }
 ]
