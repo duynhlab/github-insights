@@ -1,6 +1,33 @@
 [
   {
     "repo": "grafana-dashboards",
+    "number": 60,
+    "title": "ci: call the shared check, security and gitleaks workflows",
+    "url": "https://github.com/duynhlab/grafana-dashboards/pull/60",
+    "state": "MERGED",
+    "draft": false,
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-23T14:41:43Z",
+    "updated_at": "2026-12-23T15:16:12Z",
+    "merged_at": "2026-12-23T15:16:10Z",
+    "closed_at": "2026-12-23T15:16:10Z",
+    "additions": 50,
+    "deletions": 28,
+    "changed_files": 5,
+    "labels": [
+      "size/M"
+    ],
+    "review_decision": null,
+    "first_human_review_at": null,
+    "first_ai_review_at": null,
+    "human_reviews": 0,
+    "ai_reviews": 0,
+    "reviews": [],
+    "self_merged": true
+  },
+  {
+    "repo": "grafana-dashboards",
     "number": 59,
     "title": "ci(sonar): send the merged coverage profile to SonarQube Cloud",
     "url": "https://github.com/duynhlab/grafana-dashboards/pull/59",
@@ -17922,33 +17949,6 @@
     "self_merged": true
   },
   {
-    "repo": "homelab",
-    "number": 1094,
-    "title": "Point the cluster at the obsx v0.46.0 fleet (span privacy at the source)",
-    "url": "https://github.com/duynhlab/homelab/pull/1094",
-    "state": "MERGED",
-    "draft": false,
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-09-24T13:19:52Z",
-    "updated_at": "2026-09-24T13:25:54Z",
-    "merged_at": "2026-09-24T13:25:52Z",
-    "closed_at": "2026-09-24T13:25:52Z",
-    "additions": 38,
-    "deletions": 15,
-    "changed_files": 16,
-    "labels": [
-      "size/M"
-    ],
-    "review_decision": null,
-    "first_human_review_at": null,
-    "first_ai_review_at": null,
-    "human_reviews": 0,
-    "ai_reviews": 0,
-    "reviews": [],
-    "self_merged": true
-  },
-  {
     "repo": "user-service",
     "number": 243,
     "title": "ci: pin gha-workflows to b585c49",
@@ -24623,33 +24623,6 @@
     "ai_reviews": 0,
     "reviews": [],
     "self_merged": true
-  },
-  {
-    "repo": "cart-service",
-    "number": 183,
-    "title": "build(deps): bump github.com/go-playground/validator/v10 from 10.30.3 to 10.30.5",
-    "url": "https://github.com/duynhlab/cart-service/pull/183",
-    "state": "CLOSED",
-    "draft": false,
-    "author": "dependabot",
-    "author_is_bot": true,
-    "created_at": "2026-09-18T06:44:24Z",
-    "updated_at": "2026-09-24T16:13:26Z",
-    "merged_at": null,
-    "closed_at": "2026-09-24T16:13:24Z",
-    "additions": 17,
-    "deletions": 17,
-    "changed_files": 2,
-    "labels": [
-      "size/S"
-    ],
-    "review_decision": "REVIEW_REQUIRED",
-    "first_human_review_at": null,
-    "first_ai_review_at": null,
-    "human_reviews": 0,
-    "ai_reviews": 0,
-    "reviews": [],
-    "self_merged": false
   },
   {
     "repo": "order-service",
@@ -35694,6 +35667,33 @@
     "ai_reviews": 0,
     "reviews": [],
     "self_merged": false
+  },
+  {
+    "repo": "gh-patcher",
+    "number": 49,
+    "title": "ci: call the shared check, security and gitleaks workflows",
+    "url": "https://github.com/duynhlab/gh-patcher/pull/49",
+    "state": "MERGED",
+    "draft": false,
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-23T14:41:38Z",
+    "updated_at": "2026-12-23T15:30:38Z",
+    "merged_at": "2026-12-23T15:30:35Z",
+    "closed_at": "2026-12-23T15:30:35Z",
+    "additions": 57,
+    "deletions": 46,
+    "changed_files": 4,
+    "labels": [
+      "size/L"
+    ],
+    "review_decision": null,
+    "first_human_review_at": null,
+    "first_ai_review_at": null,
+    "human_reviews": 0,
+    "ai_reviews": 0,
+    "reviews": [],
+    "self_merged": true
   },
   {
     "repo": "gh-patcher",
@@ -48838,6 +48838,33 @@
       "size/XXL"
     ],
     "review_decision": "REVIEW_REQUIRED",
+    "first_human_review_at": null,
+    "first_ai_review_at": null,
+    "human_reviews": 0,
+    "ai_reviews": 0,
+    "reviews": [],
+    "self_merged": true
+  },
+  {
+    "repo": "gha-workflows-e2e",
+    "number": 25,
+    "title": "ci: pin gha-workflows to b585c49",
+    "url": "https://github.com/duynhlab/gha-workflows-e2e/pull/25",
+    "state": "MERGED",
+    "draft": false,
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-23T14:38:25Z",
+    "updated_at": "2026-12-23T15:30:27Z",
+    "merged_at": "2026-12-23T15:30:24Z",
+    "closed_at": "2026-12-23T15:30:24Z",
+    "additions": 16,
+    "deletions": 16,
+    "changed_files": 3,
+    "labels": [
+      "size/M"
+    ],
+    "review_decision": null,
     "first_human_review_at": null,
     "first_ai_review_at": null,
     "human_reviews": 0,
