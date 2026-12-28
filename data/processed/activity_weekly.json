@@ -665,6 +665,11 @@
     "commits": 2
   },
   {
+    "repo": "knowledge-base",
+    "week": "2026-W53",
+    "commits": 52
+  },
+  {
     "repo": "notification-service",
     "week": "2026-W53",
     "commits": 2
