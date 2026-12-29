@@ -23,12 +23,127 @@
     "author": "renovate",
     "author_is_bot": true,
     "created_at": "2026-03-12T08:30:22Z",
-    "updated_at": "2026-12-29T01:00:03Z",
+    "updated_at": "2026-12-29T14:00:14Z",
     "closed_at": null,
     "labels": [],
     "assignees": [
       "duynhne"
     ],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1755,
+    "title": "[Bug] The staff /protected/ routes have no BackendTrafficPolicy on the cluster",
+    "url": "https://github.com/duynhlab/homelab/issues/1755",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-29T07:41:50Z",
+    "updated_at": "2026-12-29T07:42:16Z",
+    "closed_at": null,
+    "labels": [
+      "area/platform",
+      "priority/normal",
+      "blocked/hardware"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1759,
+    "title": "[Task] Clear the small platform defects found by the docs check",
+    "url": "https://github.com/duynhlab/homelab/issues/1759",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-29T07:42:11Z",
+    "updated_at": "2026-12-29T07:42:11Z",
+    "closed_at": null,
+    "labels": [
+      "area/platform",
+      "priority/low",
+      "blocked/hardware"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1758,
+    "title": "[Task] Decide the OpenBAO admin path for when Keycloak or the edge is down",
+    "url": "https://github.com/duynhlab/homelab/issues/1758",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-29T07:42:07Z",
+    "updated_at": "2026-12-29T07:42:07Z",
+    "closed_at": null,
+    "labels": [
+      "area/secrets",
+      "priority/normal",
+      "blocked/decision",
+      "blocked/hardware"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1757,
+    "title": "[Task] Remove the signing key seed of the retired auth-service",
+    "url": "https://github.com/duynhlab/homelab/issues/1757",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-29T07:42:02Z",
+    "updated_at": "2026-12-29T07:42:02Z",
+    "closed_at": null,
+    "labels": [
+      "area/secrets",
+      "priority/normal",
+      "blocked/hardware"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1756,
+    "title": "[Bug] Reconciliation can report a parked payment as missing_internal",
+    "url": "https://github.com/duynhlab/homelab/issues/1756",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-29T07:41:57Z",
+    "updated_at": "2026-12-29T07:41:57Z",
+    "closed_at": null,
+    "labels": [
+      "area/apps",
+      "priority/normal",
+      "blocked/hardware"
+    ],
+    "assignees": [],
+    "comments": 0
+  },
+  {
+    "repo": "homelab",
+    "number": 1754,
+    "title": "[Bug] KyvernoPolicyRuleErrors and InventoryReserveHighLatency cannot fire",
+    "url": "https://github.com/duynhlab/homelab/issues/1754",
+    "state": "OPEN",
+    "author": "duynhne",
+    "author_is_bot": false,
+    "created_at": "2026-12-29T07:41:43Z",
+    "updated_at": "2026-12-29T07:41:43Z",
+    "closed_at": null,
+    "labels": [
+      "area/observability",
+      "priority/normal",
+      "blocked/hardware"
+    ],
+    "assignees": [],
     "comments": 0
   },
   {
@@ -2339,24 +2454,6 @@
     "labels": [
       "documentation",
       "area/databases"
-    ],
-    "assignees": [],
-    "comments": 2
-  },
-  {
-    "repo": "homelab",
-    "number": 1127,
-    "title": "docs(clickhouse): learn internals from the live Kind deployment",
-    "url": "https://github.com/duynhlab/homelab/issues/1127",
-    "state": "CLOSED",
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-09-29T06:53:20Z",
-    "updated_at": "2026-09-30T12:00:44Z",
-    "closed_at": "2026-09-30T12:00:44Z",
-    "labels": [
-      "documentation",
-      "area/observability"
     ],
     "assignees": [],
     "comments": 2
