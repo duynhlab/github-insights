@@ -23,7 +23,7 @@
     "author": "renovate",
     "author_is_bot": true,
     "created_at": "2026-03-12T08:30:22Z",
-    "updated_at": "2026-12-29T14:00:14Z",
+    "updated_at": "2026-12-29T23:09:49Z",
     "closed_at": null,
     "labels": [],
     "assignees": [
@@ -2439,24 +2439,6 @@
     ],
     "assignees": [],
     "comments": 7
-  },
-  {
-    "repo": "homelab",
-    "number": 1137,
-    "title": "docs(postgres): learn PostgreSQL 18 internals from the deployed CNPG clusters",
-    "url": "https://github.com/duynhlab/homelab/issues/1137",
-    "state": "CLOSED",
-    "author": "duynhne",
-    "author_is_bot": false,
-    "created_at": "2026-09-29T12:16:37Z",
-    "updated_at": "2026-10-01T03:06:48Z",
-    "closed_at": "2026-10-01T03:06:48Z",
-    "labels": [
-      "documentation",
-      "area/databases"
-    ],
-    "assignees": [],
-    "comments": 2
   },
   {
     "repo": "gh-patcher",
