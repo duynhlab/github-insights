@@ -75,6 +75,11 @@
     "commits": 1
   },
   {
+    "repo": "platform-infra",
+    "week": "2026-W42",
+    "commits": 39
+  },
+  {
     "repo": "product-service",
     "week": "2026-W42",
     "commits": 1
@@ -170,6 +175,11 @@
     "commits": 4
   },
   {
+    "repo": "platform-infra",
+    "week": "2026-W43",
+    "commits": 22
+  },
+  {
     "repo": "product-service",
     "week": "2026-W43",
     "commits": 5
@@ -263,6 +273,11 @@
     "repo": "payment-service",
     "week": "2026-W44",
     "commits": 5
+  },
+  {
+    "repo": "platform-infra",
+    "week": "2026-W44",
+    "commits": 10
   },
   {
     "repo": "product-service",
@@ -365,6 +380,11 @@
     "commits": 2
   },
   {
+    "repo": "platform-infra",
+    "week": "2026-W45",
+    "commits": 54
+  },
+  {
     "repo": "product-service",
     "week": "2026-W45",
     "commits": 2
@@ -430,6 +450,11 @@
     "commits": 1
   },
   {
+    "repo": "platform-infra",
+    "week": "2026-W47",
+    "commits": 4
+  },
+  {
     "repo": "release-radar",
     "week": "2026-W47",
     "commits": 13
@@ -445,6 +470,11 @@
     "commits": 31
   },
   {
+    "repo": "platform-infra",
+    "week": "2026-W48",
+    "commits": 1
+  },
+  {
     "repo": "release-radar",
     "week": "2026-W48",
     "commits": 21
@@ -458,6 +488,11 @@
     "repo": "homelab",
     "week": "2026-W49",
     "commits": 2
+  },
+  {
+    "repo": "platform-infra",
+    "week": "2026-W49",
+    "commits": 5
   },
   {
     "repo": "release-radar",
@@ -563,6 +598,11 @@
     "repo": "payment-service",
     "week": "2026-W51",
     "commits": 4
+  },
+  {
+    "repo": "platform-infra",
+    "week": "2026-W51",
+    "commits": 2
   },
   {
     "repo": "product-service",
@@ -728,6 +768,11 @@
     "repo": "knowledge-base",
     "week": "2026-W53",
     "commits": 58
+  },
+  {
+    "repo": "platform-infra",
+    "week": "2026-W53",
+    "commits": 150
   },
   {
     "repo": "product-service",
