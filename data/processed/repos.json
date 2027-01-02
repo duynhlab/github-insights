@@ -115,7 +115,7 @@
     "name": "github-insights",
     "url": "https://github.com/duynhlab/github-insights",
     "lang": "TypeScript",
-    "pushed_at": "2027-01-01T14:35:29Z",
+    "pushed_at": "2027-01-01T23:21:39Z",
     "default_branch": "main"
   },
   {
@@ -180,13 +180,6 @@
     "lang": "TypeScript",
     "pushed_at": "2026-12-29T04:25:05Z",
     "default_branch": "dev"
-  },
-  {
-    "name": "platform-infra",
-    "url": "https://github.com/duynhlab/platform-infra",
-    "lang": "HCL",
-    "pushed_at": "2027-01-01T15:02:26Z",
-    "default_branch": "main"
   },
   {
     "name": "images",
